@@ -66,7 +66,7 @@ settings; its single-seed results are kept in `results/exp03_controlled_models/s
 
 ## Trained models and test predictions
 
-Not stored in this repository because of their size. Download: **[ADD DRIVE LINK HERE]**
+Not stored in this repository because of their size. Download: **[Google Drive folder](https://drive.google.com/drive/folders/1CxiwrVxZQFlhG8UgnxaEhqyJoB1hyonO?usp=sharing)**
 
 | File | Trained with | Runs (`<model>_s<seed>`) |
 |---|---|---|
