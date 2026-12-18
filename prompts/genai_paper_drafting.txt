@@ -1,9 +1,0 @@
-Tool: Anthropic Claude (chat), December 2026.
-Purpose: draft the final IEEE paper (Word) and organize this repository from our progress report and result files.
-Inputs given: progress report PDF; results_final archive (metrics, bootstrap intervals, sensitivity, attention statistics, figures);
-course guidelines for the final paper and the GitHub repository.
-Request (summary): "Based on the results and guidelines, write the final paper (IEEE, Word, max 6 pages) and organize
-the GitHub repository (data/, prompts/, notebooks/, src/, results/, documentation/) with exp01_, exp02_ ... prefixes."
-All numbers in the paper were checked by the authors against results/_aggregate/.
-Follow-up: the authors' Kaggle/Colab notebook was given so the method description could be checked against the code;
-the AI moved the notebook's scripts into src/ (run as `python -m src.<script>`) without changing their logic.
