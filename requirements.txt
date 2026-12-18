@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+h5py
+tables      # pandas.read_hdf for the .h5 speed files (src/data.py falls back to h5py)
+torch       # training was run with the GPU builds available on Kaggle / Colab (T4)
+jupyter

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.h5
+*.npz
+*.pkl
+checkpoints/
+runs/
+results/metr-la/
+results/pems-bay/
+*.pt
+*.pth
