@@ -1,6 +1,6 @@
 # exp06_attention_analysis
 
-Where attention looks per regime; case study of sensor 717453. Paper: Section IV-F, Table V, Fig. 3.
+Where attention looks per regime; case study of sensor 717453. Paper: Section IV-F, Table V, Fig. 4.
 
 - `figures/metr-la_fig_attention_case.png`
 - `figures/metr-la_fig_attention_vs_road.png`

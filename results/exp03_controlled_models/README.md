@@ -1,6 +1,6 @@
 # exp03_controlled_models
 
-No graph vs. fixed graph (DCRNN) vs. graph attention on METR-LA, 3 seeds. Paper: Section IV-A to IV-C, Tables II–IV, Fig. 2.
+No graph vs. fixed graph (DCRNN) vs. graph attention on METR-LA, 3 seeds. Paper: Section IV-A to IV-C, Tables II–IV, Fig. 3.
 
 - `figures/metr-la_fig_gain_by_horizon.png`
 - `figures/metr-la_fig_regime_mae.png`

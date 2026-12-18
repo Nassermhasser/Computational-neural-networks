@@ -2,7 +2,7 @@
 
 - `Mhasser_Ouassif_Final_Paper_IEEE.docx`: Word source, built on the official IEEE conference template (US Letter, 2024)
 - `Mhasser_Ouassif_Final_Paper_IEEE.pdf`: compiled PDF (6 pages)
-- `figures/`: figures used in the paper (`python -m src.analysis.figures` regenerates Fig. 2)
+- `figures/`: figures used in the paper (`python -m src.analysis.figures` regenerates Fig. 3)
 - `references.bib`: the 14 references, for import into Zotero or EndNote
 - `ieee-alphabetical.csl`: the official IEEE citation style, changed only so the reference list is sorted
   alphabetically by first author (as the course requires); citation numbers [n] follow that order

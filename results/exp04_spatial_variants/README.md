@@ -1,6 +1,6 @@
 # exp04_spatial_variants
 
-Full attention and learned static graph on METR-LA (1 seed). Paper: Section IV-D, Tables II–IV, Fig. 2.
+Full attention and learned static graph on METR-LA (1 seed). Paper: Section IV-D, Tables II–IV, Fig. 3.
 
 - `figures/metr-la_fig_gain_by_horizon.png`
 - `figures/metr-la_fig_regime_mae.png`

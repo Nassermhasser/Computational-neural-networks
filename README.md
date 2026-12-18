@@ -14,15 +14,15 @@ normal, congested and rapidly changing traffic on METR-LA and PEMS-BAY.
 
 Prefixes follow the order of the experiments in the paper.
 
-| Experiment | What it does | Paper | Data | Prompts | Notebook | Results |
-|---|---|---|---|---|---|---|
-| `exp01_regime_labelling` | Traffic regimes: share of normal / congested / rapid readings, daily profile | III-B, Fig. 1 | [`data/`](data/) (METR-LA, PEMS-BAY) | none ([why](prompts/README.md)) | [`exp01_regime_labelling_analysis.ipynb`](notebooks/exp01_regime_labelling_analysis.ipynb) | [`results/exp01_regime_labelling/`](results/exp01_regime_labelling/) |
-| `exp02_baselines` | Naive baselines: last value and historical average (both datasets) | IV-A, Tables II–III | [`data/`](data/) (METR-LA, PEMS-BAY) | none ([why](prompts/README.md)) | [`exp02_baselines_analysis.ipynb`](notebooks/exp02_baselines_analysis.ipynb) | [`results/exp02_baselines/`](results/exp02_baselines/) |
-| `exp03_controlled_models` | No graph vs. fixed graph (DCRNN) vs. graph attention on METR-LA, 3 seeds | IV-A to IV-C, Tables II–IV, Fig. 2 | [`data/`](data/) (METR-LA) | none ([why](prompts/README.md)) | [`exp03_controlled_models_analysis.ipynb`](notebooks/exp03_controlled_models_analysis.ipynb) + [training seed 0](notebooks/exp03_train_seed0.ipynb), [seeds 1–2](notebooks/exp03_exp04_exp07_train_and_evaluate_kaggle.ipynb) | [`results/exp03_controlled_models/`](results/exp03_controlled_models/) |
-| `exp04_spatial_variants` | Full attention and learned static graph on METR-LA (1 seed) | IV-D, Tables II–IV, Fig. 2 | [`data/`](data/) (METR-LA) | none ([why](prompts/README.md)) | [`exp04_spatial_variants_analysis.ipynb`](notebooks/exp04_spatial_variants_analysis.ipynb) + [training](notebooks/exp03_exp04_exp07_train_and_evaluate_kaggle.ipynb) | [`results/exp04_spatial_variants/`](results/exp04_spatial_variants/) |
-| `exp05_threshold_sensitivity` | Regime threshold sensitivity on METR-LA (3×3 grid) | IV-E | [`data/`](data/) (METR-LA) | none ([why](prompts/README.md)) | [`exp05_threshold_sensitivity_analysis.ipynb`](notebooks/exp05_threshold_sensitivity_analysis.ipynb) | [`results/exp05_threshold_sensitivity/`](results/exp05_threshold_sensitivity/) |
-| `exp06_attention_analysis` | Where attention looks per regime; case study of sensor 717453 | IV-F, Table V, Fig. 3 | [`data/`](data/) (METR-LA) | none ([why](prompts/README.md)) | [`exp06_attention_analysis_analysis.ipynb`](notebooks/exp06_attention_analysis_analysis.ipynb) | [`results/exp06_attention_analysis/`](results/exp06_attention_analysis/) |
-| `exp07_pems_bay` | Generalization: no graph / fixed graph / graph attention on PEMS-BAY (1 seed) | IV-G, Tables II–IV | [`data/`](data/) (PEMS-BAY) | none ([why](prompts/README.md)) | [`exp07_pems_bay_analysis.ipynb`](notebooks/exp07_pems_bay_analysis.ipynb) + [training](notebooks/exp03_exp04_exp07_train_and_evaluate_kaggle.ipynb) | [`results/exp07_pems_bay/`](results/exp07_pems_bay/) |
+| Experiment | What it does | Paper | Data | Notebook | Results |
+|---|---|---|---|---|---|
+| `exp01_regime_labelling` | Traffic regimes: share of normal / congested / rapid readings, daily profile | III-B, Fig. 1 | [`data/`](data/) (METR-LA, PEMS-BAY) | [`exp01_regime_labelling_analysis.ipynb`](notebooks/exp01_regime_labelling_analysis.ipynb) | [`results/exp01_regime_labelling/`](results/exp01_regime_labelling/) |
+| `exp02_baselines` | Naive baselines: last value and historical average (both datasets) | IV-A, Tables II–III | [`data/`](data/) (METR-LA, PEMS-BAY) | [`exp02_baselines_analysis.ipynb`](notebooks/exp02_baselines_analysis.ipynb) | [`results/exp02_baselines/`](results/exp02_baselines/) |
+| `exp03_controlled_models` | No graph vs. fixed graph (DCRNN) vs. graph attention on METR-LA, 3 seeds | IV-A to IV-C, Tables II–IV, Fig. 3 | [`data/`](data/) (METR-LA) | [`exp03_controlled_models_analysis.ipynb`](notebooks/exp03_controlled_models_analysis.ipynb) + [training seed 0](notebooks/exp03_train_seed0.ipynb), [seeds 1–2](notebooks/exp03_exp04_exp07_train_and_evaluate_kaggle.ipynb) | [`results/exp03_controlled_models/`](results/exp03_controlled_models/) |
+| `exp04_spatial_variants` | Full attention and learned static graph on METR-LA (1 seed) | IV-D, Tables II–IV, Fig. 3 | [`data/`](data/) (METR-LA) | [`exp04_spatial_variants_analysis.ipynb`](notebooks/exp04_spatial_variants_analysis.ipynb) + [training](notebooks/exp03_exp04_exp07_train_and_evaluate_kaggle.ipynb) | [`results/exp04_spatial_variants/`](results/exp04_spatial_variants/) |
+| `exp05_threshold_sensitivity` | Regime threshold sensitivity on METR-LA (3×3 grid) | IV-E | [`data/`](data/) (METR-LA) | [`exp05_threshold_sensitivity_analysis.ipynb`](notebooks/exp05_threshold_sensitivity_analysis.ipynb) | [`results/exp05_threshold_sensitivity/`](results/exp05_threshold_sensitivity/) |
+| `exp06_attention_analysis` | Where attention looks per regime; case study of sensor 717453 | IV-F, Table V, Fig. 4 | [`data/`](data/) (METR-LA) | [`exp06_attention_analysis_analysis.ipynb`](notebooks/exp06_attention_analysis_analysis.ipynb) | [`results/exp06_attention_analysis/`](results/exp06_attention_analysis/) |
+| `exp07_pems_bay` | Generalization: no graph / fixed graph / graph attention on PEMS-BAY (1 seed) | IV-G, Tables II–IV | [`data/`](data/) (PEMS-BAY) | [`exp07_pems_bay_analysis.ipynb`](notebooks/exp07_pems_bay_analysis.ipynb) + [training](notebooks/exp03_exp04_exp07_train_and_evaluate_kaggle.ipynb) | [`results/exp07_pems_bay/`](results/exp07_pems_bay/) |
 
 ## Main results (60-minute MAE reduction vs. fixed graph, %)
 
@@ -40,7 +40,6 @@ n.s.: 95% block-bootstrap interval includes zero.
 
 ```
 data/            raw/ and processed/ (not committed) + download instructions
-prompts/         no LLM prompts are part of the method; GenAI writing support is documented here
 notebooks/       expXX_*_analysis.ipynb (one per experiment) + the Kaggle/Colab training and evaluation notebook
 src/             data, regimes, models, training, evaluation, sensitivity and attention analysis; analysis/ for the paper
 results/         one folder per experiment (CSV + figures); _aggregate/ holds the full original outputs
@@ -54,7 +53,7 @@ documentation/   paper/ (Word source, PDF, figures, references.bib) and presenta
 ```bash
 pip install -r requirements.txt
 jupyter lab notebooks/          # any expXX_*_analysis notebook
-python -m src.analysis.figures  # regenerates Fig. 2 of the paper
+python -m src.analysis.figures  # regenerates Fig. 3 of the paper
 ```
 
 **Training and evaluation** (GPU): see [`src/README.md`](src/README.md) for the exact commands, or run

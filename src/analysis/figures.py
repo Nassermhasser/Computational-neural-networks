@@ -13,7 +13,7 @@ COLORS = {"normal": "#257de0", "congested": "#f47230", "rapid": "#00b894"}
 
 
 def gain_by_horizon(dataset, models, titles, out, height=1.55):
-    """Fig. 2: relative MAE reduction vs. fixed graph at each horizon, by regime (observed-hour labels)."""
+    """Fig. 3: relative MAE reduction vs. fixed graph at each horizon, by regime (observed-hour labels)."""
     h = pd.read_csv(RESULTS / "_aggregate" / dataset / "horizon_mae.csv")
     h = h[h.labelling == "input"]
     fx = h[h.model == "fixed"].set_index(["regime", "minutes"]).MAE
